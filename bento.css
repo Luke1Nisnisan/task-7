@@ -19,7 +19,6 @@
             transform: scale(1.05);
         }
 
-        /* About Me Bento Section */
         .about-me-section {
             margin-bottom: 40px;
         }
@@ -75,7 +74,6 @@
             }
         }
 
-        /* Hobbies Section */
         .hobbies-section {
             margin-top: 40px;
             margin-bottom: 40px;
@@ -129,7 +127,6 @@
                 justify-content: center;
             }
         }
-        /* Skills Section */
         .skills-section {
             margin-top: 40px;
             margin-bottom: 40px;
@@ -191,13 +188,10 @@
                 grid-template-columns: 1fr;
             }
         }
-
-        /* Projects Section */
         .projects-section {
             margin-top: 40px;
             margin-bottom: 40px;
         }
-
         .bento-projects-container {
             padding: 30px;
             border: 4px solid black;
